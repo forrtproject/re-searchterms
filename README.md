@@ -118,7 +118,7 @@ To contribute, [sign up via the app](https://forrt.org/re-searchterms) and apply
 ## Project Personnel
 
 **Project Lead**
-Anna Yi Leung — Ludwig-Maximilians-University of Munich, Germany
+Dr. Anna Yi Leung — Ludwig-Maximilians-University of Munich, Germany
 
 **Co-Project Lead**
 Dr. Daniel Kristanto — Carl von Ossietzky Universität Oldenburg, Germany
